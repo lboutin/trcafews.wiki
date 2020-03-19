@@ -2,13 +2,15 @@ Welcome to the trcafews wiki!
 
 This is where documentation can be added on input and output parameters.
 
+EPASWMM module that export precipitations from FEWS and export simulation results to be loaded back into FEWS.
 
 Documentation from Deltares for Python:
-
 https://publicwiki.deltares.nl/display/FEWSDOC/Python+model+adapters+within+FEWS
 
 Example of iMOD adaptor:
 https://publicwiki.deltares.nl/display/FEWSDOC/iMOD+Adapter#iMODAdapter-Folderorganization
+
+
 
 Getting started
 ===============
